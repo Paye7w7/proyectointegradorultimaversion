@@ -1,0 +1,152 @@
+[16-Dec-2025 05:05:10 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:05:10 Europe/Berlin] Mensaje: hola como estas que hostales hay en la isla del sol
+[16-Dec-2025 05:05:10 Europe/Berlin] === INICIANDO PROCESAMIENTO ===
+[16-Dec-2025 05:05:10 Europe/Berlin] Consulta: hola como estas que hostales hay en la isla del sol
+[16-Dec-2025 05:05:10 Europe/Berlin] Idioma detectado: es
+[16-Dec-2025 05:05:10 Europe/Berlin] Analizando intención para: hola como estas que hostales hay en la isla del sol
+[16-Dec-2025 05:05:10 Europe/Berlin] Intención detectada: buscar_hostales (por palabra: hostal)
+[16-Dec-2025 05:05:10 Europe/Berlin] Intención: buscar_hostales
+[16-Dec-2025 05:05:10 Europe/Berlin] Procesando búsqueda de hostales...
+[16-Dec-2025 05:05:10 Europe/Berlin] Ubicación extraída: Isla del Sol
+[16-Dec-2025 05:05:10 Europe/Berlin] PHP Fatal error:  Uncaught ValueError: min(): Argument #1 ($value) must contain at least one element in D:\7mo\proyecto final\ollama\models\HostalManager.php:63
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\models\HostalManager.php(63): min(Array)
+#1 D:\7mo\proyecto final\ollama\models\HostalManager.php(34): HostalManager->obtenerPrecioDesdeHostal(1)
+#2 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(61): HostalManager->obtenerHostalesParaCarrusel(Array)
+#3 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(32): ChatAgent->procesarHostales('hola como estas...')
+#4 D:\7mo\proyecto final\ollama\public\chat_interface.php(52): ChatAgent->procesarConsulta('hola como estas...')
+#5 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\HostalManager.php on line 63
+[16-Dec-2025 05:06:38 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:06:38 Europe/Berlin] Mensaje: hi
+[16-Dec-2025 05:06:38 Europe/Berlin] === INICIANDO PROCESAMIENTO ===
+[16-Dec-2025 05:06:38 Europe/Berlin] Consulta: hi
+[16-Dec-2025 05:06:38 Europe/Berlin] Idioma detectado: en
+[16-Dec-2025 05:06:38 Europe/Berlin] Analizando intención para: hi
+[16-Dec-2025 05:06:38 Europe/Berlin] Intención por defecto: general
+[16-Dec-2025 05:06:38 Europe/Berlin] Intención: general
+[16-Dec-2025 05:06:38 Europe/Berlin] Usando Ollama para consulta general
+[16-Dec-2025 05:06:41 Europe/Berlin] Respuesta de Ollama recibida
+[16-Dec-2025 05:06:41 Europe/Berlin] Respuesta cruda: Hello there! 👋 Welcome to Isla del Sol! 
+
+I'd be happy to help you with information about our hostels here. We have several cozy accommodations with stunning views of Lake Titicaca.
+
+Since you just said hi, I'm not sure what specific information you're looking for, but I can tell you that:
+
+- We offer both private rooms and shared dormitories
+- Most hostels have hot water, WiFi, and breakfast included
+- Prices typically range from $10-25 per night depending on the room type
+- Many places incl
+[16-Dec-2025 05:06:41 Europe/Berlin] Respuesta es texto plano
+[16-Dec-2025 05:09:22 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:22 Europe/Berlin] Mensaje: hola como estas que hostales puedo encontrar en la isla del sol
+[16-Dec-2025 05:09:22 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(12): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:24 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:24 Europe/Berlin] Mensaje: hostales
+[16-Dec-2025 05:09:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(12): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:26 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:26 Europe/Berlin] Mensaje: hola
+[16-Dec-2025 05:09:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(12): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:28 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:28 Europe/Berlin] Mensaje: hi
+[16-Dec-2025 05:09:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(12): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:29 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:29 Europe/Berlin] Mensaje: no se
+[16-Dec-2025 05:09:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(12): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:53 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:53 Europe/Berlin] Mensaje: hola como estas
+[16-Dec-2025 05:09:53 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:55 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:55 Europe/Berlin] Mensaje: no se
+[16-Dec-2025 05:09:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:56 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:56 Europe/Berlin] Mensaje: hi
+[16-Dec-2025 05:09:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:57 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:57 Europe/Berlin] Mensaje: hello
+[16-Dec-2025 05:09:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:58 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:58 Europe/Berlin] Mensaje: hola
+[16-Dec-2025 05:09:58 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:09:59 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:09:59 Europe/Berlin] Mensaje: nose
+[16-Dec-2025 05:09:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:10:05 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:10:05 Europe/Berlin] Mensaje: hostales
+[16-Dec-2025 05:10:05 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:10:07 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:10:07 Europe/Berlin] Mensaje: hoteles
+[16-Dec-2025 05:10:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9
+[16-Dec-2025 05:11:07 Europe/Berlin] === NUEVA CONSULTA ===
+[16-Dec-2025 05:11:07 Europe/Berlin] Mensaje: buenas noches como estas
+[16-Dec-2025 05:11:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Database" not found in D:\7mo\proyecto final\ollama\models\BaseModel.php:9
+Stack trace:
+#0 D:\7mo\proyecto final\ollama\agents\ChatAgent.php(11): BaseModel->__construct()
+#1 D:\7mo\proyecto final\ollama\public\chat_interface.php(51): ChatAgent->__construct()
+#2 {main}
+  thrown in D:\7mo\proyecto final\ollama\models\BaseModel.php on line 9

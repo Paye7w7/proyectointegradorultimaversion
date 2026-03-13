@@ -1,0 +1,27 @@
+├── config/
+│   └── conexion.php
+│
+├── controllers/
+│   └── loginController.php
+│   └── registerController.php
+│
+├── views/
+│   ├── auth/
+│   │   ├── login.php
+│   │   └── register.php
+│   ├── huesped/
+│   │   └── index.php
+│   └── admin/
+│       └── index.php
+│   └── partials/
+│       └── navbar.php
+│
+├── index.php  ← Redireccionador
+├── logout.php
+└── assets/
+    └── css/
+    └── js/
+├── img/
+│   └──habitaciones
+│   └──hoteles
+│   └──usuarios:
